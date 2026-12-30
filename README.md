@@ -1,8 +1,13 @@
 # 武当山 · 天柱峰 ｜ Wudang Mountains
 
-[进入网页版](https://ironadd.github.io/wudangshan-3d/)　·　[下载 Blender 工程与 GLB](https://github.com/ironadd/wudangshan-3d/releases/latest/download/wudangshan-3d-models.zip)　·　[发行记录](https://github.com/ironadd/wudangshan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/wudangshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/wudangshan-3d/releases/latest/download/wudangshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
+
+沿紫霄宫古神道登天柱峰金顶，在南岩看临崖石殿。<br>
+[Visit the cliffside stone hall at Nanyan](https://ironadd.github.io/wudangshan-3d/#nanyan/walk/3/0), then rejoin the ascent from Zixiao Palace. Pass through the three Heavenly Gates to reach the Golden Hall on Tianzhu Peak.
 
 [![武当山天柱峰金顶 · Blender 实际模型渲染](docs/preview.jpg)](https://ironadd.github.io/wudangshan-3d/)
+
+[发行记录](https://github.com/ironadd/wudangshan-3d/releases)
 
 从紫霄宫外广场上山，走过七星树、黄龙洞和朝天宫，穿过三道天门，抵达天云楼广场。转入太和宫方向，沿紫金城的石墙和台阶登上天柱峰。在南岩游客中心还可以离开登顶主线，向石殿和龙头香方向走一段临崖廊道。
 
@@ -69,3 +74,21 @@ python tools/stone.py
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/qingchengshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/qingchengshan.webp" alt="青城山 · Mount Qingcheng"><br><strong>青城山</strong><br><sub>Mount Qingcheng</sub></a><br><a href="https://github.com/ironadd/qingchengshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/songshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/songshan.webp" alt="嵩山 · Mount Song"><br><strong>嵩山</strong><br><sub>Mount Song</sub></a><br><a href="https://github.com/ironadd/songshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/nanyue-hengshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/nanyue-hengshan.webp" alt="南岳衡山 · Mount Heng, Hunan"><br><strong>南岳衡山</strong><br><sub>Mount Heng, Hunan</sub></a><br><a href="https://github.com/ironadd/nanyue-hengshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
